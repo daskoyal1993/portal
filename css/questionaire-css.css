@@ -1,0 +1,583 @@
+ 
+        .headerLogo{
+            height: 50px !important;
+            width: 100px !important;
+          }
+          svg:not(:root).svg-inline--fa {
+            overflow: visible;
+          }
+          .svg-inline--fa {
+            display: inline-block;
+            font-size: inherit;
+            height: 1em;
+            overflow: visible;
+            vertical-align: -0.125em;
+          }
+          .svg-inline--fa.fa-lg {
+            vertical-align: -0.225em;
+          }
+          .svg-inline--fa.fa-w-1 {
+            width: 0.0625em;
+          }
+          .svg-inline--fa.fa-w-2 {
+            width: 0.125em;
+          }
+          .svg-inline--fa.fa-w-3 {
+            width: 0.1875em;
+          }
+          .svg-inline--fa.fa-w-4 {
+            width: 0.25em;
+          }
+          .svg-inline--fa.fa-w-5 {
+            width: 0.3125em;
+          }
+          .svg-inline--fa.fa-w-6 {
+            width: 0.375em;
+          }
+          .svg-inline--fa.fa-w-7 {
+            width: 0.4375em;
+          }
+          .svg-inline--fa.fa-w-8 {
+            width: 0.5em;
+          }
+          .svg-inline--fa.fa-w-9 {
+            width: 0.5625em;
+          }
+          .svg-inline--fa.fa-w-10 {
+            width: 0.625em;
+          }
+          .svg-inline--fa.fa-w-11 {
+            width: 0.6875em;
+          }
+          .svg-inline--fa.fa-w-12 {
+            width: 0.75em;
+          }
+          .svg-inline--fa.fa-w-13 {
+            width: 0.8125em;
+          }
+          .svg-inline--fa.fa-w-14 {
+            width: 0.875em;
+          }
+          .svg-inline--fa.fa-w-15 {
+            width: 0.9375em;
+          }
+          .svg-inline--fa.fa-w-16 {
+            width: 1em;
+          }
+          .svg-inline--fa.fa-w-17 {
+            width: 1.0625em;
+          }
+          .svg-inline--fa.fa-w-18 {
+            width: 1.125em;
+          }
+          .svg-inline--fa.fa-w-19 {
+            width: 1.1875em;
+          }
+          .svg-inline--fa.fa-w-20 {
+            width: 1.25em;
+          }
+          .svg-inline--fa.fa-pull-left {
+            margin-right: 0.3em;
+            width: auto;
+          }
+          .svg-inline--fa.fa-pull-right {
+            margin-left: 0.3em;
+            width: auto;
+          }
+          .svg-inline--fa.fa-border {
+            height: 1.5em;
+          }
+          .svg-inline--fa.fa-li {
+            width: 2em;
+          }
+          .svg-inline--fa.fa-fw {
+            width: 1.25em;
+          }
+          .fa-layers svg.svg-inline--fa {
+            bottom: 0;
+            left: 0;
+            margin: auto;
+            position: absolute;
+            right: 0;
+            top: 0;
+          }
+          .fa-layers {
+            display: inline-block;
+            height: 1em;
+            position: relative;
+            text-align: center;
+            vertical-align: -0.125em;
+            width: 1em;
+          }
+          .fa-layers svg.svg-inline--fa {
+            -webkit-transform-origin: center center;
+            transform-origin: center center;
+          }
+          .fa-layers-counter,
+          .fa-layers-text {
+            display: inline-block;
+            position: absolute;
+            text-align: center;
+          }
+          .fa-layers-text {
+            left: 50%;
+            top: 50%;
+            -webkit-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+            -webkit-transform-origin: center center;
+            transform-origin: center center;
+          }
+          .fa-layers-counter {
+            background-color: #ff253a;
+            border-radius: 1em;
+            -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+            color: #fff;
+            height: 1.5em;
+            line-height: 1;
+            max-width: 5em;
+            min-width: 1.5em;
+            overflow: hidden;
+            padding: 0.25em;
+            right: 0;
+            text-overflow: ellipsis;
+            top: 0;
+            -webkit-transform: scale(0.25);
+            transform: scale(0.25);
+            -webkit-transform-origin: top right;
+            transform-origin: top right;
+          }
+          .fa-layers-bottom-right {
+            bottom: 0;
+            right: 0;
+            top: auto;
+            -webkit-transform: scale(0.25);
+            transform: scale(0.25);
+            -webkit-transform-origin: bottom right;
+            transform-origin: bottom right;
+          }
+          .fa-layers-bottom-left {
+            bottom: 0;
+            left: 0;
+            right: auto;
+            top: auto;
+            -webkit-transform: scale(0.25);
+            transform: scale(0.25);
+            -webkit-transform-origin: bottom left;
+            transform-origin: bottom left;
+          }
+          .fa-layers-top-right {
+            right: 0;
+            top: 0;
+            -webkit-transform: scale(0.25);
+            transform: scale(0.25);
+            -webkit-transform-origin: top right;
+            transform-origin: top right;
+          }
+          .fa-layers-top-left {
+            left: 0;
+            right: auto;
+            top: 0;
+            -webkit-transform: scale(0.25);
+            transform: scale(0.25);
+            -webkit-transform-origin: top left;
+            transform-origin: top left;
+          }
+          .fa-lg {
+            font-size: 1.3333333333em;
+            line-height: 0.75em;
+            vertical-align: -0.0667em;
+          }
+          .fa-xs {
+            font-size: 0.75em;
+          }
+          .fa-sm {
+            font-size: 0.875em;
+          }
+          .fa-1x {
+            font-size: 1em;
+          }
+          .fa-2x {
+            font-size: 2em;
+          }
+          .fa-3x {
+            font-size: 3em;
+          }
+          .fa-4x {
+            font-size: 4em;
+          }
+          .fa-5x {
+            font-size: 5em;
+          }
+          .fa-6x {
+            font-size: 6em;
+          }
+          .fa-7x {
+            font-size: 7em;
+          }
+          .fa-8x {
+            font-size: 8em;
+          }
+          .fa-9x {
+            font-size: 9em;
+          }
+          .fa-10x {
+            font-size: 10em;
+          }
+          .fa-fw {
+            text-align: center;
+            width: 1.25em;
+          }
+          .fa-ul {
+            list-style-type: none;
+            margin-left: 2.5em;
+            padding-left: 0;
+          }
+          .fa-ul > li {
+            position: relative;
+          }
+          .fa-li {
+            left: -2em;
+            position: absolute;
+            text-align: center;
+            width: 2em;
+            line-height: inherit;
+          }
+          .fa-border {
+            border: solid 0.08em #eee;
+            border-radius: 0.1em;
+            padding: 0.2em 0.25em 0.15em;
+          }
+          .fa-pull-left {
+            float: left;
+          }
+          .fa-pull-right {
+            float: right;
+          }
+          .fa.fa-pull-left,
+          .fab.fa-pull-left,
+          .fal.fa-pull-left,
+          .far.fa-pull-left,
+          .fas.fa-pull-left {
+            margin-right: 0.3em;
+          }
+          .fa.fa-pull-right,
+          .fab.fa-pull-right,
+          .fal.fa-pull-right,
+          .far.fa-pull-right,
+          .fas.fa-pull-right {
+            margin-left: 0.3em;
+          }
+          .fa-spin {
+            -webkit-animation: fa-spin 2s infinite linear;
+            animation: fa-spin 2s infinite linear;
+          }
+          .fa-pulse {
+            -webkit-animation: fa-spin 1s infinite steps(8);
+            animation: fa-spin 1s infinite steps(8);
+          }
+          @-webkit-keyframes fa-spin {
+            0% {
+              -webkit-transform: rotate(0);
+              transform: rotate(0);
+            }
+            100% {
+              -webkit-transform: rotate(360deg);
+              transform: rotate(360deg);
+            }
+          }
+          @keyframes fa-spin {
+            0% {
+              -webkit-transform: rotate(0);
+              transform: rotate(0);
+            }
+            100% {
+              -webkit-transform: rotate(360deg);
+              transform: rotate(360deg);
+            }
+          }
+          .fa-rotate-90 {
+            -webkit-transform: rotate(90deg);
+            transform: rotate(90deg);
+          }
+          .fa-rotate-180 {
+            -webkit-transform: rotate(180deg);
+            transform: rotate(180deg);
+          }
+          .fa-rotate-270 {
+            -webkit-transform: rotate(270deg);
+            transform: rotate(270deg);
+          }
+          .fa-flip-horizontal {
+            -webkit-transform: scale(-1, 1);
+            transform: scale(-1, 1);
+          }
+          .fa-flip-vertical {
+            -webkit-transform: scale(1, -1);
+            transform: scale(1, -1);
+          }
+          .fa-flip-both,
+          .fa-flip-horizontal.fa-flip-vertical {
+            -webkit-transform: scale(-1, -1);
+            transform: scale(-1, -1);
+          }
+          :root .fa-flip-both,
+          :root .fa-flip-horizontal,
+          :root .fa-flip-vertical,
+          :root .fa-rotate-180,
+          :root .fa-rotate-270,
+          :root .fa-rotate-90 {
+            -webkit-filter: none;
+            filter: none;
+          }
+          .fa-stack {
+            display: inline-block;
+            height: 2em;
+            position: relative;
+            width: 2.5em;
+          }
+          .fa-stack-1x,
+          .fa-stack-2x {
+            bottom: 0;
+            left: 0;
+            margin: auto;
+            position: absolute;
+            right: 0;
+            top: 0;
+          }
+          .svg-inline--fa.fa-stack-1x {
+            height: 1em;
+            width: 1.25em;
+          }
+          .svg-inline--fa.fa-stack-2x {
+            height: 2em;
+            width: 2.5em;
+          }
+          .fa-inverse {
+            color: #fff;
+          }
+          .sr-only {
+            border: 0;
+            clip: rect(0, 0, 0, 0);
+            height: 1px;
+            margin: -1px;
+            overflow: hidden;
+            padding: 0;
+            position: absolute;
+            width: 1px;
+          }
+          .sr-only-focusable:active,
+          .sr-only-focusable:focus {
+            clip: auto;
+            height: auto;
+            margin: 0;
+            overflow: visible;
+            position: static;
+            width: auto;
+          }
+          .svg-inline--fa .fa-primary {
+            fill: var(--fa-primary-color, currentColor);
+            opacity: 1;
+            opacity: var(--fa-primary-opacity, 1);
+          }
+          .svg-inline--fa .fa-secondary {
+            fill: var(--fa-secondary-color, currentColor);
+            opacity: 0.4;
+            opacity: var(--fa-secondary-opacity, 0.4);
+          }
+          .svg-inline--fa.fa-swap-opacity .fa-primary {
+            opacity: 0.4;
+            opacity: var(--fa-secondary-opacity, 0.4);
+          }
+          .svg-inline--fa.fa-swap-opacity .fa-secondary {
+            opacity: 1;
+            opacity: var(--fa-primary-opacity, 1);
+          }
+          .svg-inline--fa mask .fa-primary,
+          .svg-inline--fa mask .fa-secondary {
+            fill: #000;
+          }
+          .fad.fa-inverse {
+            color: #fff;
+          }
+    
+          /*SNACKBAR CSS ==== DONOT REMOVE BELOW ONE*/
+          /* The snackbar - position it at the bottom and in the middle of the screen */
+            #snackbar {
+              visibility: hidden; /* Hidden by default. Visible on click */
+              min-width: 250px; /* Set a default minimum width */
+              margin-left: -125px; /* Divide value of min-width by 2 */
+              background-color: #333; /* Black background color */
+              color: #fff; /* White text color */
+              text-align: center; /* Centered text */
+              border-radius: 2px; /* Rounded borders */
+              padding: 16px; /* Padding */
+              position: fixed; /* Sit on top of the screen */
+              z-index: 1; /* Add a z-index if needed */
+              left: 50%; /* Center the snackbar */
+              bottom: 30px; /* 30px from the bottom */
+            }
+            
+            /* Show the snackbar when clicking on a button (class added with JavaScript) */
+            #snackbar.show {
+              visibility: visible; /* Show the snackbar */
+              /* Add animation: Take 0.5 seconds to fade in and out the snackbar.
+              However, delay the fade out process for 2.5 seconds */
+              -webkit-animation: fadein 0.5s, fadeout 0.5s 2.5s;
+              animation: fadein 0.5s, fadeout 0.5s 2.5s;
+            }
+            
+            /* Animations to fade the snackbar in and out */
+            @-webkit-keyframes fadein {
+              from {bottom: 0; opacity: 0;}
+              to {bottom: 30px; opacity: 1;}
+            }
+            
+            @keyframes fadein {
+              from {bottom: 0; opacity: 0;}
+              to {bottom: 30px; opacity: 1;}
+            }
+            
+            @-webkit-keyframes fadeout {
+              from {bottom: 30px; opacity: 1;}
+              to {bottom: 0; opacity: 0;}
+            }
+            
+            @keyframes fadeout {
+              from {bottom: 30px; opacity: 1;}
+              to {bottom: 0; opacity: 0;}
+            }
+            /* TILL HERE */
+    
+          .c_heading {
+            font-size: 35px;
+            line-height: normal;
+            text-align: center;
+            letter-spacing: -0.02em;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 1.5rem;
+    
+            max-width: 100%;
+            font-family: Termina, sans-serif;
+            font-weight: 700;
+          }
+          .questionnaire-container {
+            background-color: rgba(249, 247, 237, 5);
+          }
+          .small-heading {
+            font-size: 20px;
+            line-height: normal;
+            text-align: center;
+            letter-spacing: -0.02em;
+            margin-left: auto;
+            margin-right: auto;
+            margin-bottom: 1.5rem;
+            width: auto;
+            max-width: 100%;
+            font-family: Termina, sans-serif;
+            font-weight: 700;
+          }
+          .active-this {
+            background-color: rgb(40, 146, 243);
+            color: rgb(255, 255, 255);
+          }
+          .add-border {
+            border-color: rgb(40, 146, 243);
+          }
+          #questionnaire .arrows{
+            position: static;
+          }
+          #questionnaire .left-arrow-default {
+                background-image: url(../images/left-arrow-bw-dcaf5030845432e3aad8ef033b4e1411.svg);
+                height: 94px;
+                width: 94px;
+            }
+          .loadingContainer{
+            background : black;
+            width : 100vw;
+            height : 100vh;
+            text-align: center;
+            position: fixed;
+            top: 0%;
+            z-index: 99999999999999
+          }
+          .loader {
+            width: 48px;
+            height: 48px;
+            border: 5px solid #FFF;
+            border-bottom-color: #FF3D00;
+            border-radius: 50%;
+            display: inline-block;
+            box-sizing: border-box;
+            animation: rotation 1s linear infinite;
+            margin-top:25%;
+            }
+    
+            @keyframes rotation {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+            } 
+            .ft_text {
+             background: #e6f1f7;
+            width: 45px;
+            line-height: 48px;
+            color: #697881;
+            font-weight: 500;
+            text-align: center;
+            border: 1px solid #999797;
+            font-size: 13px;
+            margin-left: -11px;
+            border-radius: 0px 15px 15px 0px;
+            }
+            
+            .hover\:bg-blue-500:hover{
+              background-color: rgb(245 235 189);
+            }
+            .breaker{
+              display: block;
+              margin-bottom:15px;
+            }
+            .common-text{
+            font-size: 14px; 
+            line-height: 20px;
+            }
+
+            .common-text-bold{
+              font-size: 14px; 
+              line-height: 20px; 
+              font-weight: bold;
+            }
+
+            .\!ring-transparent{
+              background-color: #fff !important;
+            }
+            .mb-15{
+              margin-bottom:15px;
+            }
+            .mt-15{
+              margin-top:15px;
+            }
+
+            ul.riksandconsiderations li {
+              margin-bottom: 15px;
+              line-height: 160%;
+            }
+            ul.list-section{
+              list-style-type: circle;
+               list-style-position: inside;
+            }
+            /*====questionaire page edits===*/
+            .adding-class, .adding-class-checkbox{
+              border: none !important;
+              justify-content: flex-start!important;
+              padding:0!important;
+            }
+            .adding-class, .adding-class-checkbox{
+              column-gap:5px;
+            }
+            /*ends here*/

@@ -1,0 +1,576 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.p_v2_flow {
+    background: #fff !important;
+    border-bottom: 1px solid #ddd !important;
+    padding: 20px 0 !important;
+}
+
+.p_v2_flow img {
+    max-width: 100px !important;
+    display: inline-block !important;
+}
+
+.banner_pe2 span {
+    font-size: 16px;
+}
+
+.banner_pe2 span abbr {
+    color: #cc3333;
+}
+
+.banner_pe2 h2 {
+    font-size: 39px;
+    font-weight: 500;
+    color: #000;
+    line-height: 45px;
+    margin-top: 7px;
+    margin-bottom: 20px;
+}
+
+
+.banner_pe2 p {
+    color: #333;
+    font-size: 17px;
+}
+
+.bannerul {
+    padding: 0;
+    margin: 30px 0 0 0;
+}
+
+.bannerul li {
+    font-size: 17px;
+    list-style: none;
+    padding: 10px 0 10px 50px;
+}
+
+.bannerul li:nth-child(1) {
+    background: url(../images/pe2/li-1.png) no-repeat left center;
+}
+
+.bannerul li:nth-child(2) {
+    background: url(../images/pe2/li-2.png) no-repeat 4px center;
+}
+
+.bannerul li:nth-child(3) {
+    background: url(../images/pe2/li-3.png) no-repeat 2px center;
+}
+
+.btn_get {
+    background: #cc3333;
+    font-weight: 600;
+    color: #fff;
+    padding: 14px 50px;
+    border-radius: 50px;
+}
+
+.btn_get:hover {
+    background: #000;
+    color: #fff;
+}
+
+.banner_pe2 {
+    padding: 50px 0;
+}
+
+.banner_faq .card-header {
+    padding: 20px 0 !important;
+    margin-bottom: 0;
+    background-color: #fff !important;
+    border-top: 1px solid #333 !important;
+    border-bottom: 0 !important;
+    border-radius: 0 !important;
+    position: relative;
+}
+
+.banner_faq .card-body {
+    padding: 0;
+}
+
+.banner_faq .card-body p {
+    color: #333;
+}
+
+.banner_faq .card-body h5 {
+    color: #000;
+}
+
+.banner_faq {
+    padding: 15px 0 60px 0;
+}
+
+
+
+.banner_faq .card-header::after {
+    content: '';
+    background: url(../images/pe2/faqpluse.png) no-repeat center center;
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    background-size: 100%;
+    top: 21px;
+    right: 0;
+}
+
+.banner_faq .card-header[aria-expanded="true"]::after {
+    content: '';
+    background: url(../images/pe2/faqclose.png) no-repeat center center;
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    background-size: 100%;
+    top: 21px;
+    right: 0;
+}
+
+
+
+
+.banner_01 {
+    background: url(../images/pe2/banner1.jpg) no-repeat center center;
+    height: 315px;
+    background-size: cover !important;
+}
+
+.banner_01_mid {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: table;
+}
+
+.banner_01_min {
+    width: 100%;
+    height: 100%;
+    display: table-cell;
+    vertical-align: middle;
+    text-align: center;
+}
+
+
+.use_sectuion p {
+    color: #333;
+}
+
+.use_sectuion p span {
+    font-size: 12px;
+    line-height: 18px;
+    display: block;
+    color: #666666;
+}
+
+.how_touse_sectuion h2 {
+    font-size: 39px;
+    margin-bottom: 15px;
+}
+
+
+.how_touse_sectuion {
+    background: #f5f5f5;
+    padding: 60px 0;
+}
+
+.how_to_use {
+    padding: 60px 0;
+}
+
+.howto_div {
+    margin-top: 30px;
+}
+
+.howto_div_content {
+    padding: 0 30px;
+}
+
+.howto_div_content p {
+    font-size: 16px;
+}
+
+.howto_div_content h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    min-height: 60px;
+}
+
+.howto_div_number {
+    width: 35px;
+    height: 35px;
+    background: #000;
+    color: #fff;
+    line-height: 37px;
+    text-align: center;
+    border-radius: 50%;
+    margin: 20px auto;
+}
+
+
+.how_to_use h2 {
+    font-size: 39px;
+}
+
+.btn_get_functions {
+    background: #333;
+    font-weight: 500;
+    font-size: 14px;
+    width: 200px;
+    position: relative;
+    padding: 12px 50px;
+}
+
+.btn_get_functions .fas {
+    position: absolute;
+    right: 40px;
+    top: 16px;
+}
+
+
+.safety_sections {
+    background: #f5f5f5;
+    padding: 60px 0;
+}
+
+.safety_sections p,
+.safety_sections li {
+    font-size: 14px;
+}
+
+
+/* FAQ */
+#faqAccordion_section .card-header,
+#faqAccordion_section .card-body {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+#faqAccordion_section .card-header {
+    background: none;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+
+#faqAccordion_section .box {
+    border-bottom: 1px solid #000;
+    border-top: 1px solid #000;
+    border-left: 0;
+    border-radius: 0;
+    border-right: 0;
+    margin: 0;
+    margin-top: 0px;
+    margin-top: -1px;
+    background: #fff;
+}
+
+
+#faqAccordion_section h5 {
+    font-size: 20px;
+    font-weight: normal;
+    color: #000;
+}
+
+#faqAccordion_section .card-header::before {
+    color: #000;
+}
+
+#faqAccordion_section .card-body {
+    padding-top: 0;
+}
+
+
+
+.faq_section {
+    padding: 50px 0;
+}
+
+#faqAccordion_section {
+    margin-top: 30px;
+}
+
+#faqAcc_section .box p,
+#faqAccordion_section .box p {
+    color: #333;
+    font-size: 16px;
+}
+
+.getStartedCta2.getStartedCta2_faq {
+    text-transform: none;
+    font-weight: 400;
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
+#faqAccordion_section .card-header[aria-expanded=true]::before {
+    text-indent: -9999999999999px;
+    background: url(../images/pe2/faq1.png) no-repeat top center;
+    width: 24px;
+    height: 24px;
+    background-size: 100%;
+}
+
+#faqAccordion_section .card-header[aria-expanded=false]::before {
+    text-indent: -9999999999999px;
+    background: url(../images/pe2/faq2.png) no-repeat top center;
+    width: 24px;
+    height: 24px;
+    background-size: 100%;
+}
+
+
+.h2_table h2 {
+    font-size: 39px;
+}
+
+.banner_02 {
+    background: url(../images/pe2/banner2.jpg) no-repeat center center;
+    height: 315px;
+    background-size: cover !important;
+}
+
+.pe-footer-area {
+    padding-bottom: 0 !important;
+    background: #000 !important;
+}
+
+#new_copyrights {
+    padding-bottom: 30px;
+    background: #000 !important;
+    border-top: 1px solid #fff;
+}
+
+
+#new_footer .desktop_links_v6 {
+    justify-content: left;
+}
+
+#new_footer .desktop_links_v6 li {
+    margin-left: 0;
+    margin-right: 15px;
+}
+
+.alpha_v6_footer {
+    background: #000000 !important;
+    padding-top: 50px;
+}
+
+.alpha_v6_footer h5::before {
+    display: none;
+}
+
+#new_copyrights {
+    background: #000;
+    border-top: 1px solid #fff;
+    padding-bottom: 50px;
+}
+
+#new_copyrights .copyright_links li a {
+    color: #fff;
+    font-size: 14px;
+}
+
+#new_copyrights .copyright_links li span {
+    padding: 0 5px;
+}
+
+#new_copyrights p {
+    font-size: 14px;
+    color: #fff;
+}
+
+#new_footer .contacts li a {
+    color: #c6c6c6;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+#new_copyrights .copyright_links li a,
+#new_copyrights p {
+    color: #c6c6c6;
+    font-size: 13px;
+}
+
+.how_touse_sectuion span {
+    font-size: 12px;
+    display: block;
+    opacity: 0.7;
+}
+
+.safety_sections ul {
+    padding-left: 14px;
+}
+
+.safety_sections_top li+li {
+    margin-top: 20px;
+}
+
+@media screen and (max-width: 1199px) {
+    #faqAccordion_section h5 {
+        padding-right: 50px;
+    }
+
+    .howto_div_content {
+        padding: 0;
+    }
+
+    .howto_div_content h3 {
+        font-size: 20px;
+        min-height: 50px;
+    }
+
+    .howto_div_content p {
+        font-size: 14px;
+    }
+
+    .banner_pe2 h2 {
+        font-size: 26px;
+        line-height: 34px;
+    }
+
+    .banner_pe2 p,
+    .banner_faq .card-body p,
+    #faqAcc_section .box p,
+    #faqAccordion_section .box p {
+        font-size: 14px;
+    }
+
+    .bannerul li {
+        font-size: 14px;
+        padding: 8px 0 8px 36px;
+        background-size: 24px !important;
+    }
+
+    .bannerul {
+        margin: 0;
+    }
+
+    .banner_01 {
+        height: 202px;
+    }
+
+    .how_touse_sectuion h2 {
+        font-size: 26px;
+    }
+
+    .how_touse_sectuion p {
+        font-size: 14px;
+    }
+
+    .how_to_use h2,
+    .h2_table {
+        font-size: 26px;
+    }
+}
+
+
+
+
+
+
+@media screen and (max-width: 767px) {
+
+    #faqAccordion_section h5 {
+        font-size: 18px;
+        padding-right: 50px;
+    }
+
+    #new_footer .contacts li a,
+    #new_copyrights .copyright_links li a,
+    #new_copyrights p {
+        font-size: 11px;
+    }
+
+    #new_footer .desktop_links_v6 li {
+        float: left;
+    }
+
+    .colorfff {
+        text-align: left;
+    }
+
+    .desktop_links {
+        display: block !important;
+    }
+
+    .new_sleep_footer h5 {
+        font-size: 12px !important;
+    }
+
+    .legitscript img {
+        width: 80px;
+        height: 70px;
+        margin-left: -16px;
+        margin-top: 3px;
+    }
+
+    #new_copyrights p {
+        text-align: left;
+    }
+
+    #new_copyrights {
+        padding-bottom: 30px;
+    }
+
+
+
+    .banner_pe2 {
+        padding: 30px 0 20px 0;
+    }
+
+
+    .banner_pe2 .btn_get {
+        display: block;
+    }
+
+    .banner_right {
+        padding: 0;
+        margin-top: 30px;
+    }
+
+    .banner_faq {
+        padding: 15px 0 20px 0;
+    }
+
+    .banner_01_top {
+        background: url(../images/pe2/bg-top_mb.jpg) no-repeat center center;
+        background-size: auto;
+        height: 370px;
+        background-size: cover !important;
+        padding-bottom: 60px;
+    }
+
+    .banner_01_top .banner_01_min {
+        vertical-align: bottom;
+    }
+
+    .how_touse_sectuion span {
+        font-size: 11px;
+    }
+
+    .a1_banner {
+        padding: 0;
+        margin-top: 30px;
+    }
+
+    .howto_div_content h3 {
+        min-height: 0;
+    }
+
+    .banner_02 {
+        height: 262px;
+        background: url(../images/pe2/banner2-mb.jpg) no-repeat center center;
+    }
+
+    .faq_mobile_qa .collapse:not(.show) {
+        display: block !important;
+    }
+
+    .faq_mobile_qa .card-header::after {
+        display: none !important;
+    }
+
+    .faq_mobile_qa .card-header {
+        pointer-events: none;
+    }
+}
